@@ -15,7 +15,7 @@ function specialtiesFor(venue){return [...new Set([venue.cuisine,...(venue.genre
 const specialties=[...new Set(data.flatMap(specialtiesFor))].sort();
 const towns=['Fort Erie','Grimsby','Lincoln','Niagara Falls','Niagara-on-the-Lake','Pelham','Port Colborne','St. Catharines','Thorold','Wainfleet','Welland','West Lincoln'];
 const el=id=>document.getElementById(id);function options(id,values,label){el(id).replaceChildren(new Option(label,''),...values.map(v=>new Option(v,v)))}options('specialty',specialties,'All specialties');options('town',towns,'All municipalities');options('creator',creators.map(c=>c.name),'All sources');
-let map,layer,userLayer,view='list',userLocation=null,selectedId=null,locationRequest=0;
+let map,layer,userLayer,view='list',userLocation=null,userLocationLabel='',selectedId=null,locationRequest=0;
 function node(tag,txt){const n=document.createElement(tag);n.textContent=txt;return n}function link(txt,url){const a=node('a',txt);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}creators.forEach(c=>{const li=node('li','');li.append(c.url?link(c.name,c.url):node('span',c.name),node('small',' · '+c.kind));el('sources').append(li)});
 
 function distanceKm(a,b){const rad=x=>x*Math.PI/180;const lat=rad(b[0]-a[0]),lon=rad(b[1]-a[1]);const h=Math.sin(lat/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(lon/2)**2;return 6371*2*Math.atan2(Math.sqrt(h),Math.sqrt(Math.max(0,1-h)));}
@@ -24,17 +24,151 @@ function renderMap(rows){
  if(!map){map=L.map('map').setView([43.08,-79.25],10);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);layer=L.layerGroup().addTo(map);userLayer=L.layerGroup().addTo(map);}
  layer.clearLayers();userLayer.clearLayers();const mapped=rows.filter(d=>d.coords);let selectedMarker;
  mapped.forEach(d=>{const popup=node('div','');popup.append(link(d.name,'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(d.name+' '+d.address+' '+d.town)),node('p',d.address+' · '+d.town));const button=node('button','View listing');button.type='button';button.onclick=()=>{selectedId=d.id;setView('list');document.getElementById('venue-'+d.id)?.scrollIntoView({block:'center',behavior:'instant'});};popup.append(button);const marker=L.circleMarker(d.coords,{radius:8,color:'#a34219',fillColor:'#dc713d',fillOpacity:.9,weight:2}).bindPopup(popup).addTo(layer);marker.on('click',()=>{selectedId=d.id;});if(selectedId===d.id)selectedMarker=marker;});
- if(userLocation)L.circleMarker(userLocation,{radius:9,color:'#fff',fillColor:'#2563eb',fillOpacity:1,weight:3}).bindPopup('Your current location').addTo(userLayer);
+ if(userLocation)L.circleMarker(userLocation,{radius:9,color:'#fff',fillColor:'#2563eb',fillOpacity:1,weight:3}).bindPopup(node('span',userLocationLabel)).addTo(userLayer);
  map.invalidateSize();const points=mapped.map(d=>d.coords);if(userLocation)points.push(userLocation);
  if(selectedMarker){map.setView(selectedMarker.getLatLng(),15);selectedMarker.openPopup();}else if(points.length)map.fitBounds(L.latLngBounds(points),{padding:[28,28],maxZoom:15});else map.setView([43.08,-79.25],10);
- el('mapNote').textContent=mapped.length+' of '+rows.length+' matching places mapped. '+(rows.length-mapped.length)+' await verified coordinates and remain in the list. Orange markers: venues; blue marker: your location. Map data: OpenStreetMap.';
+ el('mapNote').textContent=mapped.length+' of '+rows.length+' matching places mapped. '+(rows.length-mapped.length)+' await verified coordinates and remain in the list. Orange markers: venues; blue marker: your selected location. Map data: OpenStreetMap.';
 }
+// Device and address lookups share a request token, so late callbacks cannot
+// replace a newer origin. Origin coordinates and address cache stay in memory.
+let locationSource='',addressController=null,lastLookupAt=0;
+const addressCache=new Map();
+const ADDRESS_LOOKUP_URL='https://photon.komoot.io/api/';
+function locationStatus(message){el('locationStatus').textContent=message;}
+function resetLocationButtons(){
+ el('locateBtn').disabled=false;
+ el('locateBtn').textContent=locationSource==='device'?'Refresh location':'Use my location';
+ el('addressGo').disabled=false;el('addressGo').textContent='Find nearby';
+}
+function cancelLocationRequest(){
+ ++locationRequest;addressController?.abort();addressController=null;resetLocationButtons();
+ if(el('deviceLocationStatus').textContent==='Finding your location…')el('deviceLocationStatus').textContent='Location request cancelled';
+ if(el('addressFeedback').textContent==='Finding matching locations…')el('addressFeedback').textContent='Search cancelled. Submit again to retry.';
+}
+function setLocationMode(mode,focus=false){
+ cancelLocationRequest();const current=mode==='current';
+ el('currentLocationPanel').hidden=!current;el('addressLocationPanel').hidden=current;
+ el('addressResults').replaceChildren();el('addressResults').hidden=true;
+ el('locationModeCurrent').setAttribute('aria-pressed',String(current));
+ el('locationModeAddress').setAttribute('aria-pressed',String(!current));
+ if(focus&&!current)el('addressInput').focus();
+}
+function applyLocation(coords,label,source){
+ userLocation=coords;userLocationLabel=label;locationSource=source;selectedId=null;
+ el('clearLocationBtn').hidden=false;resetLocationButtons();
+ locationStatus('Using '+label+'. Mapped places are sorted nearest first. Distances are straight-line estimates; unmapped places follow.');render();
+}
+el('locationModeCurrent').onclick=()=>setLocationMode('current');
+el('locationModeAddress').onclick=()=>setLocationMode('address',true);
 el('locateBtn').onclick=()=>{
- if(!navigator.geolocation){el('locationStatus').textContent='Location is unavailable in this browser. Places are listed alphabetically.';return;}
- const request=++locationRequest;el('locateBtn').disabled=true;el('locationStatus').textContent='Finding your location…';
- navigator.geolocation.getCurrentPosition(position=>{if(request!==locationRequest)return;userLocation=[position.coords.latitude,position.coords.longitude];selectedId=null;el('locateBtn').disabled=false;el('locateBtn').textContent='Update location';el('clearLocationBtn').hidden=false;el('locationStatus').textContent='Mapped places are sorted nearest first. Distances are straight-line estimates. Unmapped places follow. Your location stays in this browser.';render();},error=>{if(request!==locationRequest)return;el('locateBtn').disabled=false;el('locationStatus').textContent=error.code===1?'Location access is blocked. Allow location in your browser settings to sort nearest first. Places are listed alphabetically until then.':error.code===3?'Finding your location timed out. Places are listed alphabetically. Try again to sort nearest first.':'Your location could not be determined. Places are listed alphabetically. Try again to sort nearest first.';},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
+ cancelLocationRequest();const request=locationRequest;
+ if(!navigator.geolocation){el('deviceLocationStatus').textContent='Location is unavailable in this browser. Try Look up address.';return;}
+ el('locateBtn').disabled=true;el('locateBtn').textContent='Finding location…';
+ el('deviceLocationStatus').textContent='Finding your location…';
+ navigator.geolocation.getCurrentPosition(position=>{
+  if(request!==locationRequest)return;
+  const {latitude,longitude,accuracy}=position.coords;
+  if(!Number.isFinite(latitude)||!Number.isFinite(longitude)||Math.abs(latitude)>90||Math.abs(longitude)>180){
+   el('deviceLocationStatus').textContent='Your device returned an invalid location. Try again or look up an address.';resetLocationButtons();return;
+  }
+  el('deviceLocationStatus').textContent=Number.isFinite(accuracy)?'Located · about '+Math.round(accuracy)+' m accuracy':'Location found';
+  applyLocation([latitude,longitude],'your current location','device');
+ },error=>{
+  if(request!==locationRequest)return;resetLocationButtons();
+  if(error.code===1){el('locateBtn').textContent='Location blocked';el('deviceLocationStatus').textContent='Allow location in browser or system settings, or use Look up address.';}
+  else el('deviceLocationStatus').textContent=error.code===3?'Location timed out. Try again or look up an address.':'Your location could not be determined. Try Look up address.';
+  if(!userLocation)locationStatus('Places are listed alphabetically. Use your location or look up an address for nearest-first results.');
+ },{enableHighAccuracy:false,timeout:10000,maximumAge:60000});
 };
-el('clearLocationBtn').onclick=()=>{++locationRequest;userLocation=null;selectedId=null;el('locateBtn').disabled=false;el('locateBtn').textContent='Use current location';el('clearLocationBtn').hidden=true;el('locationStatus').textContent='Location cleared. Places are listed alphabetically. Use your location to sort nearest first.';render();};
+function inNiagaraArea(coords){return coords?.length===2&&coords.every(Number.isFinite)&&coords[0]>=42.8&&coords[0]<=43.4&&coords[1]>=-79.9&&coords[1]<=-78.9;}
+function addressKey(value){
+ return value.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(street|st)\b/g,'st').replace(/\b(avenue|ave)\b/g,'ave').replace(/\b(road|rd)\b/g,'rd').replace(/[^a-z0-9]+/g,' ').trim();
+}
+function knownAddressMatches(query){
+ const key=addressKey(query);
+ return data.filter(v=>v.coords&&v.operatingStatus!=='reported-closed'&&[v.name,v.address||'',(v.address||'')+' '+v.town,v.name+' '+v.town].some(s=>addressKey(s)===key))
+  .map(v=>({coords:v.coords,label:v.name+' · '+v.address+', '+v.town,detail:'Mapped establishment'})).slice(0,5);
+}
+function photonMatches(payload){
+ if(!Array.isArray(payload?.features))throw new Error('Invalid search response');
+ const matches=[],keys=new Set();
+ for(const feature of payload.features){
+  const point=feature.geometry?.coordinates,p=feature.properties||{};
+  if(feature.geometry?.type!=='Point'||!Array.isArray(point))continue;
+  const coords=[point[1],point[0]];
+  if(!inNiagaraArea(coords)||p.countrycode!=='CA'||!/(niagara)/i.test(p.county||p.district||''))continue;
+  const street=[p.housenumber,p.street].filter(Boolean).join(' ');
+  const label=[p.name,street,p.city||p.town||p.locality,p.state].filter(Boolean).filter((s,i,a)=>a.indexOf(s)===i).join(', ');
+  if(!label)continue;
+  const key=label+'|'+coords.join(',');if(keys.has(key))continue;keys.add(key);
+  matches.push({coords,label,detail:p.type==='street'?'Street location · approximate':p.type==='city'||p.osm_key==='place'&&!p.housenumber?'Area location · approximate':'Address or place match'});
+ }
+ return matches.slice(0,5);
+}
+function showAddressMatches(matches,request){
+ const list=el('addressResults');list.replaceChildren();list.hidden=!matches.length;
+ el('addressFeedback').textContent=matches.length?'Choose the location to use for nearby places.':'No matching Niagara locations found. Try a street number and municipality, or coordinates.';
+ for(const match of matches){
+  const li=node('li',''),button=node('button','');button.type='button';
+  button.append(node('strong',match.label),node('small',match.detail));
+  button.onclick=()=>{
+   if(request!==locationRequest)return;
+   cancelLocationRequest();applyLocation(match.coords,match.label,'address');
+   list.replaceChildren();list.hidden=true;el('addressFeedback').textContent='Selected '+match.label;
+   el('addressGo').focus();
+  };
+  li.append(button);list.append(li);
+ }
+}
+el('addressInput').addEventListener('input',()=>{
+ cancelLocationRequest();el('addressResults').replaceChildren();el('addressResults').hidden=true;el('addressFeedback').textContent='';
+});
+el('addressForm').onsubmit=async event=>{
+ event.preventDefault();const query=el('addressInput').value.trim();
+ if(query.length<3){el('addressFeedback').textContent='Enter an address or place name with at least three characters.';el('addressInput').focus();return;}
+ cancelLocationRequest();const request=locationRequest;
+ el('addressResults').replaceChildren();el('addressResults').hidden=true;
+ const coordinateMatch=query.match(/^([+-]?\d+(?:\.\d+)?)\s*,\s*([+-]?\d+(?:\.\d+)?)$/);
+ if(coordinateMatch){
+  const coords=coordinateMatch.slice(1).map(Number);
+  if(!inNiagaraArea(coords)){el('addressFeedback').textContent='Enter latitude, longitude in the Niagara area, for example 43.125, -79.201.';return;}
+  applyLocation(coords,coords.map(n=>n.toFixed(5)).join(', '),'address');el('addressFeedback').textContent='Using the coordinates you entered.';return;
+ }
+ const local=knownAddressMatches(query);
+ if(local.length){showAddressMatches(local,request);return;}
+ const cacheKey=addressKey(query);
+ if(addressCache.has(cacheKey)){showAddressMatches(addressCache.get(cacheKey),request);return;}
+ el('addressGo').disabled=true;el('addressGo').textContent='Finding…';el('addressFeedback').textContent='Finding matching locations…';
+ const controller=new AbortController();addressController=controller;let timeout;
+ try{
+  // One explicit search per submission; no requests while typing. Keep traffic
+  // moderate and reuse responses in this tab, as required by Photon's demo API.
+  const delay=Math.max(0,1100-(Date.now()-lastLookupAt));
+  if(delay)await new Promise(resolve=>setTimeout(resolve,delay));
+  if(request!==locationRequest)return;
+  const url=new URL(ADDRESS_LOOKUP_URL);
+  for(const [k,v] of Object.entries({q:query,limit:'5',lang:'en',bbox:'-79.9,42.8,-78.9,43.4'}))url.searchParams.set(k,v);
+  lastLookupAt=Date.now();timeout=setTimeout(()=>controller.abort(),12000);
+  const response=await fetch(url,{signal:controller.signal,credentials:'omit',referrerPolicy:'strict-origin-when-cross-origin'});
+  if(!response.ok)throw new Error('Search unavailable');
+  const matches=photonMatches(await response.json());
+  if(request!==locationRequest)return;
+  if(addressCache.size>=20)addressCache.delete(addressCache.keys().next().value);
+  addressCache.set(cacheKey,matches);showAddressMatches(matches,request);
+ }catch(error){
+  if(request!==locationRequest)return;
+  el('addressFeedback').textContent=error.name==='AbortError'?'Address lookup timed out. Try again, use a mapped establishment name, or enter coordinates.':'Address lookup is temporarily unavailable. Try again, use a mapped establishment name, or enter coordinates.';
+ }finally{
+  clearTimeout(timeout);
+  if(request===locationRequest){addressController=null;resetLocationButtons();}
+ }
+};
+el('clearLocationBtn').onclick=()=>{
+ cancelLocationRequest();userLocation=null;userLocationLabel='';locationSource='';selectedId=null;
+ el('clearLocationBtn').hidden=true;el('addressInput').value='';el('addressResults').replaceChildren();el('addressResults').hidden=true;el('addressFeedback').textContent='';addressCache.clear();
+ el('deviceLocationStatus').textContent='Location cleared. Use your location to try again.';resetLocationButtons();
+ locationStatus('Location cleared. Places are listed alphabetically. Use your location or look up an address for nearest-first results.');render();
+};
 
 for(const genre of genres){
  const candidates=data.filter(v=>(v.genres||[]).includes(genre)&&editorialOutlets(v).size>0).sort((a,b)=>editorialOutlets(b).size-editorialOutlets(a).size||a.name.localeCompare(b.name));
