@@ -1,0 +1,50 @@
+{
+  "queryUrl": "https://photon.komoot.io/api/?q=3641+Portage+Road+Niagara+Falls&limit=5&bbox=-79.9%2C42.8%2C-78.9%2C43.4&lang=en",
+  "retrievedAt": "2026-11-28",
+  "response": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 178358474,
+          "osm_key": "place",
+          "osm_value": "house_number",
+          "type": "house",
+          "housenumber": "3641",
+          "street": "Portage Road",
+          "city": "Niagara Falls",
+          "county": "Niagara",
+          "state": "Ontario",
+          "country": "Canada",
+          "postcode": "L2J 2L1",
+          "countrycode": "CA",
+          "extent": [
+            -79.099709,
+            43.1207307,
+            -79.0996639,
+            43.120071
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -79.09967642777778,
+            43.12025425
+          ]
+        }
+      }
+    ]
+  },
+  "venueId": "cookies-and-more-bakery-niagara-falls",
+  "addressSource": "https://localcanada.net/b/cookies-and-more-bakery-niagara-falls",
+  "reviewedAt": "2026-11-28",
+  "selectedOsmId": 178358474,
+  "method": "Exact house number, street and city match; address-level point. Unit 21 confirmed by multiple directory records. Postal code differs between OSM and directory, so no postcode is asserted. No point was copied from neighbouring Pho Queen (unit 20).",
+  "corroboratingSources": [
+    "https://restaurantguru.com/Cookies-and-More-Bakery-Niagara-Falls",
+    "https://www.jobbank.gc.ca/jobsearch/jobposting/50196615"
+  ],
+  "editorialReview": "Reviewed Found in the Falls bakery guide; it does not mention this bakery. No editorial outlet count assigned."
+}

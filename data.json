@@ -205,6 +205,12 @@
       "name": "Air Canada enRoute",
       "url": "https://enroute.aircanada.com/best-new-restaurants/past-lists/",
       "kind": "Food writer / restaurant awards editorial"
+    },
+    {
+      "id": "local-canada",
+      "name": "Local Canada",
+      "url": "https://localcanada.net/",
+      "kind": "Business directory / customer ratings; not critic coverage"
     }
   ],
   "venues": [
@@ -3908,6 +3914,34 @@
       "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D92604&outFields=*&outSR=4326&f=pjson",
       "coordinateVerifiedAt": "2026-11-28",
       "coordinateMethod": "2025 Niagara Employment Inventory hotel/restaurant point; name and 346 King Street address matched to regional restaurant inspection record."
+    },
+    {
+      "id": "cookies-and-more-bakery-niagara-falls",
+      "name": "Cookies and More Bakery",
+      "aliases": [
+        "Cookies & More",
+        "Cookies & More Bakery"
+      ],
+      "town": "Niagara Falls",
+      "cuisine": "Bakery",
+      "genres": [
+        "Bakery & pastries",
+        "Cookies",
+        "Doughnuts",
+        "Italian",
+        "Sweet treats"
+      ],
+      "address": "3641 Portage Road, Unit 21",
+      "addressSource": "https://localcanada.net/b/cookies-and-more-bakery-niagara-falls",
+      "addressVerifiedAt": "2026-11-28",
+      "coords": [
+        43.12025425,
+        -79.09967642777778
+      ],
+      "coordinateSource": "https://photon.komoot.io/api/?q=3641+Portage+Road+Niagara+Falls&limit=5&bbox=-79.9%2C42.8%2C-78.9%2C43.4&lang=en",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "OpenStreetMap address point for 3641 Portage Road, Niagara Falls, returned by Photon. Unit 21 independently corroborated by directory records. Address-level location, not a verified unit entrance; OSM postal code is not used. Cached response: sources/geocoding/cookies-and-more.json.",
+      "status": "Address source reviewed; address-level map point. Confirm opening hours before visiting."
     }
   ],
   "mentions": [
@@ -7235,6 +7269,36 @@
       "checkedAt": "2026-11-28",
       "sponsorship": "Unknown",
       "type": "Local directory address reference; not critic coverage"
+    },
+    {
+      "id": "mention-318",
+      "venueId": "cookies-and-more-bakery-niagara-falls",
+      "creatorId": "local-canada",
+      "url": "https://localcanada.net/b/cookies-and-more-bakery-niagara-falls",
+      "type": "Directory listing; customer ratings are not critic coverage",
+      "date": "2026-09-25",
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown"
+    },
+    {
+      "id": "mention-319",
+      "venueId": "cookies-and-more-bakery-niagara-falls",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/stcatharinesON/comments/1kvxtkc/looking_for_bakeries/",
+      "type": "Community bakery and doughnut suggestion; not critic coverage",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown"
+    },
+    {
+      "id": "mention-320",
+      "venueId": "cookies-and-more-bakery-niagara-falls",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/niagarafallsontario/comments/1lr3c7u/best_pastry_shop_open_on_sundays_and_restaurant/",
+      "type": "Community doughnut suggestion; not critic coverage",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown"
     }
   ],
   "coverageMethodology": {
