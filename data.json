@@ -163,6 +163,48 @@
       "name": "Felicia Bouchier",
       "url": "https://www.feliciabouchier.com/",
       "kind": "Personal café blog; not professional critic coverage"
+    },
+    {
+      "id": "welland-bia",
+      "name": "Downtown Welland BIA",
+      "url": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/",
+      "kind": "Local business directory; not critic coverage"
+    },
+    {
+      "id": "lighthouse-festival",
+      "name": "Lighthouse Festival — Local Directory",
+      "url": "https://lighthousetheatre.com/directory/port-colborne/",
+      "kind": "Local visitor directory; not critic coverage"
+    },
+    {
+      "id": "town-fort-erie",
+      "name": "Town of Fort Erie — Visitor Guide",
+      "url": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "kind": "Municipal visitor directory, 2025–2026; not critic coverage"
+    },
+    {
+      "id": "bridgeburg-bia",
+      "name": "Historic Bridgeburg District",
+      "url": "https://bridgeburgdistrict.ca/index.php/business-listings/food-drink",
+      "kind": "Local business directory; not critic coverage"
+    },
+    {
+      "id": "crystal-ridge-go",
+      "name": "Crystal Ridge Go",
+      "url": "https://www.crystalridgego.com/",
+      "kind": "Local directory; not critic coverage"
+    },
+    {
+      "id": "fort-erie-radio",
+      "name": "Fort Erie Radio",
+      "url": "https://forterieradio.ca/",
+      "kind": "Local news / business reporting; not critic reviews"
+    },
+    {
+      "id": "air-canada-enroute",
+      "name": "Air Canada enRoute",
+      "url": "https://enroute.aircanada.com/best-new-restaurants/past-lists/",
+      "kind": "Food writer / restaurant awards editorial"
     }
   ],
   "venues": [
@@ -1036,12 +1078,14 @@
       "name": "Matteo’s Ristorante",
       "town": "Welland",
       "cuisine": "Italian",
-      "address": null,
+      "address": "125 East Main Street",
       "coords": null,
       "status": "Current operation not verified",
       "genres": [
         "Italian"
-      ]
+      ],
+      "addressSource": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/page/3/",
+      "addressVerifiedAt": "2026-11-28"
     },
     {
       "id": "the-fox-and-hummingbird-tea-room-welland",
@@ -1065,7 +1109,8 @@
       "status": "Current operation not verified",
       "genres": [
         "Café"
-      ]
+      ],
+      "locality": "Crystal Beach"
     },
     {
       "id": "diner-house-29-st-catharines",
@@ -2957,6 +3002,912 @@
       "addressSource": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=3D6D2499-C1D5-48F2-B280-D95C3F158C37",
       "addressVerifiedAt": "2026-11-28",
       "locality": "West Thorold / Schmon Parkway"
+    },
+    {
+      "id": "black-sheep-coffee-roasters-welland",
+      "name": "Black Sheep Coffee Roasters",
+      "town": "Welland",
+      "cuisine": "Café",
+      "genres": [
+        "Café"
+      ],
+      "address": "64 Niagara Street",
+      "coords": [
+        42.99295742794948,
+        -79.25234484782557
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://blacksheepniagara.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://blacksheepniagara.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D98050&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "bridgewater-brewery-welland",
+      "name": "Bridgewater Brewery",
+      "town": "Welland",
+      "cuisine": "Brewery",
+      "genres": [
+        "Brewery",
+        "Pizza"
+      ],
+      "address": "60 Niagara Street",
+      "coords": [
+        42.992834892965526,
+        -79.25230090837071
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D91667&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "blue-star-restaurant-welland",
+      "name": "Blue Star Restaurant",
+      "town": "Welland",
+      "cuisine": "Diner",
+      "genres": [
+        "Diner",
+        "Brunch",
+        "Canadian"
+      ],
+      "address": "676 King Street",
+      "coords": [
+        42.97499599310876,
+        -79.25078191626781
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.wellandbluestar.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://www.wellandbluestar.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D89574&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "benedicts-breakfast-welland",
+      "name": "Benedict’s Breakfast",
+      "town": "Welland",
+      "cuisine": "Brunch",
+      "genres": [
+        "Brunch",
+        "Diner"
+      ],
+      "address": "623 King Street",
+      "coords": [
+        42.97628861685709,
+        -79.25169494027234
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.benedictsbreakfast.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://www.benedictsbreakfast.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D93734&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "fireside-restaurant-welland",
+      "name": "Fireside Restaurant",
+      "town": "Welland",
+      "cuisine": "Greek",
+      "genres": [
+        "Greek",
+        "Canadian"
+      ],
+      "address": "153 Southworth Street North",
+      "coords": [
+        42.977213065713315,
+        -79.23565540116347
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://firesidewelland.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://firesidewelland.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D93116&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "evelyns-sandwich-factory-welland",
+      "name": "Evelyn’s Sandwich Factory",
+      "town": "Welland",
+      "cuisine": "Deli",
+      "genres": [
+        "Deli & sandwiches"
+      ],
+      "address": "15 Niagara Street",
+      "coords": [
+        42.991957167059326,
+        -79.25289475732885
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/page/2/",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D97353&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "east-side-diner-welland",
+      "name": "East Side Diner",
+      "town": "Welland",
+      "cuisine": "Diner",
+      "genres": [
+        "Diner",
+        "Brunch"
+      ],
+      "address": "268 East Main Street",
+      "coords": [
+        42.99351970653087,
+        -79.24260961806547
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D88336&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "cheers-restaurant-welland",
+      "name": "Cheers Restaurant",
+      "town": "Welland",
+      "cuisine": "Greek pub",
+      "genres": [
+        "Greek",
+        "Pub"
+      ],
+      "address": "292 East Main Street",
+      "coords": [
+        42.993635099923054,
+        -79.2416211407228
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://cheersyiamas.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://cheersyiamas.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D84924&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "european-pantry-welland",
+      "name": "The European Pantry",
+      "town": "Welland",
+      "cuisine": "Deli",
+      "genres": [
+        "Deli & sandwiches"
+      ],
+      "address": "30 Avenue Place",
+      "coords": [
+        42.99031193638368,
+        -79.24950724828177
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://theeuropeanpantry.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://theeuropeanpantry.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D85033&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "cafe-amalia-welland",
+      "name": "Café Amalia",
+      "town": "Welland",
+      "cuisine": "Café",
+      "genres": [
+        "Café"
+      ],
+      "address": "445 Thorold Road",
+      "coords": [
+        43.003424827129386,
+        -79.27783508543072
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.thoroldtoday.ca/directory/restaurants-all/cafe-amalia-11738",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D97748&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "thailandia-welland",
+      "name": "Thailandia",
+      "town": "Welland",
+      "cuisine": "Thai",
+      "genres": [
+        "Thai"
+      ],
+      "address": "119 East Main Street",
+      "coords": [
+        42.992021219767395,
+        -79.24735965906753
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.thailandiacuisine.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://www.thailandiacuisine.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D90189&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "bomb-bish-bakery-welland",
+      "name": "Bomb Bish Bakery & Café",
+      "town": "Welland",
+      "cuisine": "Bakery",
+      "genres": [
+        "Bakery & pastries",
+        "Butter tarts",
+        "Café"
+      ],
+      "address": "185 East Main Street",
+      "coords": null,
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://bombbishbakery.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://bombbishbakery.ca/"
+    },
+    {
+      "id": "cool-licks-welland",
+      "name": "Cool Licks Ice Cream Parlour",
+      "town": "Welland",
+      "cuisine": "Desserts",
+      "genres": [
+        "Ice cream & gelato",
+        "Sweet treats"
+      ],
+      "address": "642 King Street",
+      "coords": [
+        42.975369614095435,
+        -79.2507774581022
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=B7F38656-9068-4200-A305-6F97C50D70DA",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D97956&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "breakwall-brewing-port-colborne",
+      "name": "Breakwall Brewing Company",
+      "town": "Port Colborne",
+      "cuisine": "Brewery",
+      "genres": [
+        "Brewery",
+        "Pizza",
+        "Burgers"
+      ],
+      "address": "46 Clarence Street",
+      "coords": [
+        42.885981956653964,
+        -79.25182364561506
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D95005&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "the-lock-pizza-port-colborne",
+      "name": "The Lock Wood Fired Pizza",
+      "town": "Port Colborne",
+      "cuisine": "Pizza",
+      "genres": [
+        "Pizza",
+        "Italian"
+      ],
+      "address": "182 West Street",
+      "coords": [
+        42.88454855351787,
+        -79.25032115659464
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://thelockpizza.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://thelockpizza.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D97787&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "canalside-port-colborne",
+      "name": "Canalside Restaurant & Inn",
+      "town": "Port Colborne",
+      "cuisine": "Canadian",
+      "genres": [
+        "Canadian"
+      ],
+      "address": "232 West Street",
+      "coords": [
+        42.885882539308724,
+        -79.2504036043905
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.canalside.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://www.canalside.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D95605&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "san-marcos-port-colborne",
+      "name": "San Marco’s Ristorante",
+      "town": "Port Colborne",
+      "cuisine": "Italian",
+      "genres": [
+        "Italian"
+      ],
+      "address": "164 Clarence Street",
+      "coords": [
+        42.885770911844496,
+        -79.25606651250192
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D87773&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "pie-guys-port-colborne",
+      "name": "The Pie Guys Bakery & Café — Port Colborne",
+      "town": "Port Colborne",
+      "cuisine": "Bakery",
+      "genres": [
+        "Bakery & pastries",
+        "Butter tarts",
+        "Café"
+      ],
+      "address": "118 West Street",
+      "coords": null,
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://thepieguysbakery.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://thepieguysbakery.com/"
+    },
+    {
+      "id": "archies-subs-port-colborne",
+      "name": "Archie’s Subs & Eatery",
+      "town": "Port Colborne",
+      "cuisine": "Deli",
+      "genres": [
+        "Deli & sandwiches",
+        "Burgers"
+      ],
+      "address": "95 Clarence Street",
+      "coords": [
+        42.88646633832432,
+        -79.25354497621898
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://archiessubs.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://archiessubs.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D96048&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "eh-amigos-port-colborne",
+      "name": "Eh Amigos Cantina",
+      "town": "Port Colborne",
+      "cuisine": "Mexican",
+      "genres": [
+        "Mexican & tacos"
+      ],
+      "address": "20 Clarence Street",
+      "coords": [
+        42.885973583524965,
+        -79.25076306008846
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D96028&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "minor-fisheries-port-colborne",
+      "name": "Minor Fisheries",
+      "town": "Port Colborne",
+      "cuisine": "Seafood",
+      "genres": [
+        "Seafood"
+      ],
+      "address": "176 West Street",
+      "coords": [
+        42.884422293603706,
+        -79.25030864720014
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.minorfisheries.net",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://www.minorfisheries.net",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D96045&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "lucky-thai-port-colborne",
+      "name": "Lucky Thai Restaurant",
+      "town": "Port Colborne",
+      "cuisine": "Thai",
+      "genres": [
+        "Thai"
+      ],
+      "address": "196 Main Street West",
+      "coords": [
+        42.89969894173061,
+        -79.25177295617894
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://luckythai.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://luckythai.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D96089&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "la-dolce-vita-port-colborne",
+      "name": "La Dolce Vita Bakery",
+      "town": "Port Colborne",
+      "cuisine": "Bakery",
+      "genres": [
+        "Bakery & pastries",
+        "Italian"
+      ],
+      "address": "331 Main Street West",
+      "coords": [
+        42.89914555886797,
+        -79.25563297274624
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://ldvbakery.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://ldvbakery.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D85873&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "backroad-barbecue-port-colborne",
+      "name": "Backroad Barbecue Company",
+      "town": "Port Colborne",
+      "cuisine": "Barbecue",
+      "genres": [
+        "Barbecue"
+      ],
+      "address": "344 King Street",
+      "coords": [
+        42.88912369018267,
+        -79.25208106808807
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D95544&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "whiskey-and-walleye-port-colborne",
+      "name": "Whiskey & Walleye",
+      "town": "Port Colborne",
+      "cuisine": "Canadian",
+      "genres": [
+        "Canadian",
+        "Seafood"
+      ],
+      "address": "3 Marina Drive",
+      "coords": [
+        42.87703334640099,
+        -79.25422868300654
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.whiskeyandwalleye.ca",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://www.whiskeyandwalleye.ca",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D84853&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "rizzos-house-of-parm-fort-erie",
+      "name": "Rizzo’s House of Parm",
+      "town": "Fort Erie",
+      "cuisine": "Italian",
+      "genres": [
+        "Italian"
+      ],
+      "address": "2 Ridgeway Road",
+      "coords": [
+        42.87626969253388,
+        -79.0585929798803
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.rizzoshouseofparm.com/contact",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Crystal Beach",
+      "website": "https://www.rizzoshouseofparm.com/contact",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D90686&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "brimstone-brewing-fort-erie",
+      "name": "Brimstone Brewing Company & Smokehouse",
+      "town": "Fort Erie",
+      "cuisine": "Brewery",
+      "genres": [
+        "Brewery",
+        "Barbecue"
+      ],
+      "address": "209 Ridge Road North",
+      "coords": [
+        42.88049329651216,
+        -79.05225105801554
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.brimstonebrewing.ca",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Ridgeway",
+      "website": "https://www.brimstonebrewing.ca",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D86219&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "335-on-the-ridge-fort-erie",
+      "name": "335 on the Ridge",
+      "town": "Fort Erie",
+      "cuisine": "Canadian",
+      "genres": [
+        "Canadian",
+        "Pizza"
+      ],
+      "address": "335 Ridge Road North",
+      "coords": [
+        42.88397550199417,
+        -79.05235805316211
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://335ontheridge.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Ridgeway",
+      "website": "https://335ontheridge.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D97522&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "trailside-bar-and-grill-fort-erie",
+      "name": "Trailside Bar & Grill",
+      "town": "Fort Erie",
+      "cuisine": "Pub",
+      "genres": [
+        "Pub",
+        "Burgers"
+      ],
+      "address": "282 Ridge Road North",
+      "coords": [
+        42.88254023170263,
+        -79.05135858882821
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://trailsidebarandgrill.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Ridgeway",
+      "website": "https://trailsidebarandgrill.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D85852&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "erie-indian-bistro-fort-erie",
+      "name": "Erie Indian Bistro",
+      "town": "Fort Erie",
+      "cuisine": "Indian",
+      "genres": [
+        "Indian"
+      ],
+      "address": "367 Ridge Road North",
+      "coords": [
+        42.88476678970492,
+        -79.05241156913947
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://erieindianbistro.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Ridgeway",
+      "website": "https://erieindianbistro.com/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D92504&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "aneta-pizzeria-fort-erie",
+      "name": "Aneta Pizzeria",
+      "town": "Fort Erie",
+      "cuisine": "Pizza",
+      "genres": [
+        "Pizza"
+      ],
+      "address": "504 Ridge Road North",
+      "coords": null,
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.yellowpages.ca/bus/Ontario/Ridgeway/Aneta-Pizzeria/89040.html",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Ridgeway"
+    },
+    {
+      "id": "happy-jacks-fort-erie",
+      "name": "Happy Jack’s Restaurant & Tavern",
+      "town": "Fort Erie",
+      "cuisine": "Chinese",
+      "genres": [
+        "Chinese & dim sum"
+      ],
+      "address": "98 Niagara Boulevard",
+      "coords": [
+        42.91136085189886,
+        -78.90902961428628
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://happyjacksrestaurant.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://happyjacksrestaurant.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D91457&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "the-barrel-fort-erie",
+      "name": "The Barrel Restaurant",
+      "town": "Fort Erie",
+      "cuisine": "Italian",
+      "genres": [
+        "Italian",
+        "Pizza"
+      ],
+      "address": "224 Garrison Road",
+      "coords": [
+        42.905179789876364,
+        -78.92294687629877
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://thebarrel.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://thebarrel.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D89290&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "green-acres-fort-erie",
+      "name": "Green Acres Family Restaurant",
+      "town": "Fort Erie",
+      "cuisine": "Canadian",
+      "genres": [
+        "Canadian",
+        "Seafood"
+      ],
+      "address": "1554 Garrison Road",
+      "coords": [
+        42.9050549911142,
+        -78.97321319434351
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://greenacresrestaurant.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://greenacresrestaurant.ca/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D85316&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "niagara-samosa-factory-fort-erie",
+      "name": "Niagara Samosa Factory",
+      "town": "Fort Erie",
+      "cuisine": "Vegetarian",
+      "genres": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "address": "562 Central Avenue",
+      "coords": [
+        42.930144191078746,
+        -78.91864563299588
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://bridgeburgdistrict.ca/index.php/business-listings/food-drink",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D87495&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "little-red-coffee-fort-erie",
+      "name": "Little Red Coffee & Catering",
+      "town": "Fort Erie",
+      "cuisine": "Café",
+      "genres": [
+        "Café",
+        "Deli & sandwiches"
+      ],
+      "address": "46 Queen Street",
+      "coords": [
+        42.90922099318894,
+        -78.91219162068013
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Bridgeburg",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D87887&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "you-deserve-it-fort-erie",
+      "name": "You Deserve It Café & Creamery",
+      "town": "Fort Erie",
+      "cuisine": "Café",
+      "genres": [
+        "Café",
+        "Ice cream & gelato"
+      ],
+      "address": "1243 Garrison Road, Unit 5",
+      "coords": [
+        42.904438040676794,
+        -78.96164039955106
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D95238&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "city-thai-fort-erie",
+      "name": "City Thai Restaurant",
+      "town": "Fort Erie",
+      "cuisine": "Thai",
+      "genres": [
+        "Thai"
+      ],
+      "address": "93 Niagara Boulevard",
+      "coords": [
+        42.91091115260482,
+        -78.90981919991535
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.citythai.org/",
+      "addressVerifiedAt": "2026-11-28",
+      "website": "https://www.citythai.org/",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D94036&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory business point in WGS84; business identity, municipality and address manually matched against the separately linked business, local directory or official address source. Approximate business point, not an entrance pin."
+    },
+    {
+      "id": "kaizen-sushi-and-ramen-fort-erie",
+      "name": "Kaizen Sushi & Ramen",
+      "town": "Fort Erie",
+      "cuisine": "Japanese",
+      "genres": [
+        "Japanese & sushi"
+      ],
+      "address": "41 Jarvis Street",
+      "coords": null,
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.kaizensushiandramen.com/",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Bridgeburg",
+      "website": "https://www.kaizensushiandramen.com/"
+    },
+    {
+      "id": "kinfolk-bakeshop-fort-erie",
+      "name": "Kinfolk Bakeshop & Café",
+      "town": "Fort Erie",
+      "address": "250 Ridge Road North",
+      "coords": null,
+      "cuisine": "Bakery",
+      "genres": [
+        "Café",
+        "Bakery & pastries"
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.kinfolkridgeway.ca/",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Ridgeway",
+      "website": "https://www.kinfolkridgeway.ca/"
+    },
+    {
+      "id": "red-ganache-ridgeway-fort-erie",
+      "name": "Red Ganache — Ridgeway",
+      "town": "Fort Erie",
+      "address": "238 Ridge Road North",
+      "coords": null,
+      "cuisine": "Bakery",
+      "genres": [
+        "Café",
+        "Bakery & pastries"
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.crystalridgego.com/listings/red-ganache",
+      "addressVerifiedAt": "2026-11-28",
+      "locality": "Ridgeway"
+    },
+    {
+      "id": "rex-hotel-welland",
+      "name": "The Rex Hotel",
+      "town": "Welland",
+      "address": "346 King Street",
+      "coords": [
+        42.984505199742685,
+        -79.25075257590996
+      ],
+      "cuisine": "Italian",
+      "genres": [
+        "Italian",
+        "Pizza"
+      ],
+      "status": "Address source reviewed; confirm opening hours before visiting",
+      "addressSource": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=2B959480-09D6-4C2A-81AF-D9AA1CDFEB06",
+      "addressVerifiedAt": "2026-11-28",
+      "locationDatasetYear": 2025,
+      "coordinateSource": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45/query?where=OBJECTID%3D92604&outFields=*&outSR=4326&f=pjson",
+      "coordinateVerifiedAt": "2026-11-28",
+      "coordinateMethod": "2025 Niagara Employment Inventory hotel/restaurant point; name and 346 King Street address matched to regional restaurant inspection record."
     }
   ],
   "mentions": [
@@ -5773,6 +6724,517 @@
       "checkedAt": "2026-11-28",
       "sponsorship": "Unknown",
       "type": "Community lunch suggestion; not critic coverage"
+    },
+    {
+      "id": "mention-267",
+      "venueId": "black-sheep-coffee-roasters-welland",
+      "creatorId": "business",
+      "url": "https://blacksheepniagara.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-268",
+      "venueId": "bridgewater-brewery-welland",
+      "creatorId": "lighthouse-festival",
+      "url": "https://lighthousetheatre.com/directory/port-colborne/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local visitor directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-269",
+      "venueId": "blue-star-restaurant-welland",
+      "creatorId": "business",
+      "url": "https://www.wellandbluestar.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-270",
+      "venueId": "benedicts-breakfast-welland",
+      "creatorId": "business",
+      "url": "https://www.benedictsbreakfast.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-271",
+      "venueId": "fireside-restaurant-welland",
+      "creatorId": "business",
+      "url": "https://firesidewelland.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-272",
+      "venueId": "evelyns-sandwich-factory-welland",
+      "creatorId": "welland-bia",
+      "url": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/page/2/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local business directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-273",
+      "venueId": "east-side-diner-welland",
+      "creatorId": "welland-bia",
+      "url": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local business directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-274",
+      "venueId": "cheers-restaurant-welland",
+      "creatorId": "business",
+      "url": "https://cheersyiamas.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-275",
+      "venueId": "european-pantry-welland",
+      "creatorId": "business",
+      "url": "https://theeuropeanpantry.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-276",
+      "venueId": "cafe-amalia-welland",
+      "creatorId": "thoroldtoday",
+      "url": "https://www.thoroldtoday.ca/directory/restaurants-all/cafe-amalia-11738",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local business directory listing; not a critic review"
+    },
+    {
+      "id": "mention-277",
+      "venueId": "thailandia-welland",
+      "creatorId": "business",
+      "url": "https://www.thailandiacuisine.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-278",
+      "venueId": "bomb-bish-bakery-welland",
+      "creatorId": "business",
+      "url": "https://bombbishbakery.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-279",
+      "venueId": "cool-licks-welland",
+      "creatorId": "niagara-public-health",
+      "url": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=B7F38656-9068-4200-A305-6F97C50D70DA",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Official address record; inspection history is not a dining endorsement"
+    },
+    {
+      "id": "mention-280",
+      "venueId": "breakwall-brewing-port-colborne",
+      "creatorId": "lighthouse-festival",
+      "url": "https://lighthousetheatre.com/directory/port-colborne/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local visitor directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-281",
+      "venueId": "the-lock-pizza-port-colborne",
+      "creatorId": "business",
+      "url": "https://thelockpizza.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-282",
+      "venueId": "canalside-port-colborne",
+      "creatorId": "business",
+      "url": "https://www.canalside.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-283",
+      "venueId": "san-marcos-port-colborne",
+      "creatorId": "lighthouse-festival",
+      "url": "https://lighthousetheatre.com/directory/port-colborne/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local visitor directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-284",
+      "venueId": "pie-guys-port-colborne",
+      "creatorId": "business",
+      "url": "https://thepieguysbakery.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-285",
+      "venueId": "archies-subs-port-colborne",
+      "creatorId": "business",
+      "url": "https://archiessubs.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-286",
+      "venueId": "eh-amigos-port-colborne",
+      "creatorId": "lighthouse-festival",
+      "url": "https://lighthousetheatre.com/directory/port-colborne/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local visitor directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-287",
+      "venueId": "minor-fisheries-port-colborne",
+      "creatorId": "business",
+      "url": "https://www.minorfisheries.net",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-288",
+      "venueId": "lucky-thai-port-colborne",
+      "creatorId": "business",
+      "url": "https://luckythai.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-289",
+      "venueId": "la-dolce-vita-port-colborne",
+      "creatorId": "business",
+      "url": "https://ldvbakery.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-290",
+      "venueId": "backroad-barbecue-port-colborne",
+      "creatorId": "lighthouse-festival",
+      "url": "https://lighthousetheatre.com/directory/port-colborne/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local visitor directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-291",
+      "venueId": "whiskey-and-walleye-port-colborne",
+      "creatorId": "business",
+      "url": "https://www.whiskeyandwalleye.ca",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-292",
+      "venueId": "rizzos-house-of-parm-fort-erie",
+      "creatorId": "business",
+      "url": "https://www.rizzoshouseofparm.com/contact",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-293",
+      "venueId": "brimstone-brewing-fort-erie",
+      "creatorId": "business",
+      "url": "https://www.brimstonebrewing.ca",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-294",
+      "venueId": "335-on-the-ridge-fort-erie",
+      "creatorId": "business",
+      "url": "https://335ontheridge.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-295",
+      "venueId": "trailside-bar-and-grill-fort-erie",
+      "creatorId": "business",
+      "url": "https://trailsidebarandgrill.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-296",
+      "venueId": "erie-indian-bistro-fort-erie",
+      "creatorId": "business",
+      "url": "https://erieindianbistro.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-297",
+      "venueId": "aneta-pizzeria-fort-erie",
+      "creatorId": "yellowpages",
+      "url": "https://www.yellowpages.ca/bus/Ontario/Ridgeway/Aneta-Pizzeria/89040.html",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Directory address listing; not critic coverage"
+    },
+    {
+      "id": "mention-298",
+      "venueId": "happy-jacks-fort-erie",
+      "creatorId": "business",
+      "url": "https://happyjacksrestaurant.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-299",
+      "venueId": "the-barrel-fort-erie",
+      "creatorId": "business",
+      "url": "https://thebarrel.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-300",
+      "venueId": "green-acres-fort-erie",
+      "creatorId": "business",
+      "url": "https://greenacresrestaurant.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-301",
+      "venueId": "niagara-samosa-factory-fort-erie",
+      "creatorId": "bridgeburg-bia",
+      "url": "https://bridgeburgdistrict.ca/index.php/business-listings/food-drink",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local business directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-302",
+      "venueId": "little-red-coffee-fort-erie",
+      "creatorId": "town-fort-erie",
+      "url": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "2025–2026 municipal visitor directory; confirm current details"
+    },
+    {
+      "id": "mention-303",
+      "venueId": "you-deserve-it-fort-erie",
+      "creatorId": "town-fort-erie",
+      "url": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "2025–2026 municipal visitor directory; confirm current details"
+    },
+    {
+      "id": "mention-304",
+      "venueId": "city-thai-fort-erie",
+      "creatorId": "business",
+      "url": "https://www.citythai.org/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-305",
+      "venueId": "kaizen-sushi-and-ramen-fort-erie",
+      "creatorId": "business",
+      "url": "https://www.kaizensushiandramen.com/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-306",
+      "venueId": "kinfolk-bakeshop-fort-erie",
+      "creatorId": "business",
+      "url": "https://www.kinfolkridgeway.ca/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Business website; address and menu"
+    },
+    {
+      "id": "mention-307",
+      "venueId": "red-ganache-ridgeway-fort-erie",
+      "creatorId": "crystal-ridge-go",
+      "url": "https://www.crystalridgego.com/listings/red-ganache",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local directory listing; not critic coverage"
+    },
+    {
+      "id": "mention-308",
+      "venueId": "rex-hotel-welland",
+      "creatorId": "niagara-public-health",
+      "url": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=2B959480-09D6-4C2A-81AF-D9AA1CDFEB06",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Official address record; not a dining endorsement"
+    },
+    {
+      "id": "mention-309",
+      "venueId": "red-ganache-ridgeway-fort-erie",
+      "creatorId": "fort-erie-radio",
+      "url": "https://forterieradio.ca/new-bake-shop-and-cafe-coming-to-ridge-road-this-december/",
+      "date": "2025-11-22",
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "November 2025 branch-opening announcement; not a critic review"
+    },
+    {
+      "id": "mention-310",
+      "venueId": "rizzos-house-of-parm-fort-erie",
+      "creatorId": "air-canada-enroute",
+      "url": "https://enroute.aircanada.com/best-new-restaurants/past-lists/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "2023 Best New Restaurants Top 10 record; historical food editorial",
+      "editorialFamily": "air-canada-enroute"
+    },
+    {
+      "id": "mention-311",
+      "venueId": "bomb-bish-bakery-welland",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/niagara/comments/1q65ybc/butter_tarts/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Community butter-tart suggestion; not critic coverage"
+    },
+    {
+      "id": "mention-312",
+      "venueId": "cool-licks-welland",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/Welland/comments/16b65wp/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Community ice-cream suggestion; not critic coverage"
+    },
+    {
+      "id": "mention-313",
+      "venueId": "rex-hotel-welland",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/Welland/comments/1bdo8rj/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Community pizza suggestion; not critic coverage"
+    },
+    {
+      "id": "mention-314",
+      "venueId": "evelyns-sandwich-factory-welland",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/Welland/comments/1bdo8rj/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Community sandwich suggestion; not critic coverage"
+    },
+    {
+      "id": "mention-315",
+      "venueId": "happy-jacks-fort-erie",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/FortErieON/comments/1wkw0wc/just_moved_here/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Community restaurant suggestion; not critic coverage"
+    },
+    {
+      "id": "mention-316",
+      "venueId": "pie-guys-port-colborne",
+      "creatorId": "reddit-community",
+      "url": "https://www.reddit.com/r/niagarafallsontario/comments/1j90gin/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Community bakery suggestion; not critic coverage"
+    },
+    {
+      "id": "mention-317",
+      "venueId": "matteos-ristorante-welland",
+      "creatorId": "welland-bia",
+      "url": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/page/3/",
+      "date": null,
+      "checkedAt": "2026-11-28",
+      "sponsorship": "Unknown",
+      "type": "Local directory address reference; not critic coverage"
     }
   ],
   "coverageMethodology": {
@@ -5942,7 +7404,7 @@
     "service": "https://services1.arcgis.com/WxiLK82TWf8W3O3f/arcgis/rest/services/OpenData_Consolidated_NEI_Opendata/FeatureServer/45",
     "attribution": "Contains information licensed under the Open Government Licence – Niagara Region.",
     "license": "https://niagaraopendata.ca/pages/open-government-license-2-0-niagara-region",
-    "method": "Unique name/municipality candidates and manually reviewed aliases; business website or authoritative current local directory address required before accepting a business point. Existing sourced points retained. Conflicts, relocations and reported closures held for review. Survey points are approximate business locations, not entrance or navigation pins.",
+    "method": "Unique name/municipality candidates and manually reviewed aliases; business website, local visitor/business directory or official address record required before accepting a surveyed business point. Source year and operating status remain separate from address verification. Conflicts, relocations and reported closures held for review. Survey points are approximate business locations, not entrance or navigation pins.",
     "audit": "sources/nei/location-review.json",
     "communitySource": "https://www.reddit.com/r/stcatharinesON/comments/1uvja4a/first_new_recommendation_everyone_tell_us_the/",
     "communityPolicy": "Community suggestions are discovery leads and excluded from editorial outlet counts. No bulk import of all inventory businesses."

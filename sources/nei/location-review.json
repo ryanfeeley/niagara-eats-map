@@ -3371,6 +3371,1086 @@
       "addressExcerpts": [
         "1 Front Street South"
       ]
+    },
+    {
+      "venueId": "black-sheep-coffee-roasters-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 98050,
+          "nei_id": 8078,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "The Black Sheep Lounge",
+          "businessstreetnumber": "64",
+          "businessstreetname": "Niagara Street",
+          "businessunit": null,
+          "businesspostalcode": "L3C1H9",
+          "businesswebsite": "www.blacksheepniagara.com",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25234484782557,
+          "y": 42.99295742794948
+        }
+      },
+      "addressSource": "https://blacksheepniagara.com/",
+      "addressExcerpts": [
+        "64 Niagara Street"
+      ]
+    },
+    {
+      "venueId": "bridgewater-brewery-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 91667,
+          "nei_id": 51158,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Bridgewater Brewery",
+          "businessstreetnumber": "60",
+          "businessstreetname": "Niagara Street",
+          "businessunit": null,
+          "businesspostalcode": "L3C1H9",
+          "businesswebsite": "www.bridgewaterbrewery.ca",
+          "primarynaics": 312120,
+          "industry": "Breweries"
+        },
+        "geometry": {
+          "x": -79.25230090837071,
+          "y": 42.992834892965526
+        }
+      },
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressExcerpts": [
+        "60 Niagara Street"
+      ]
+    },
+    {
+      "venueId": "blue-star-restaurant-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 89574,
+          "nei_id": 7646,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Blue Star Restaurant Ltd.",
+          "businessstreetnumber": "676",
+          "businessstreetname": "King Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B3N2",
+          "businesswebsite": "www.wellandbluestar.com",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25078191626781,
+          "y": 42.97499599310876
+        }
+      },
+      "addressSource": "https://www.wellandbluestar.com/",
+      "addressExcerpts": [
+        "676 King Street"
+      ]
+    },
+    {
+      "venueId": "benedicts-breakfast-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 93734,
+          "nei_id": 7649,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Benedicts",
+          "businessstreetnumber": "623",
+          "businessstreetname": "King Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B3L4",
+          "businesswebsite": "www.benedictsbreakfast.ca/",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25169494027234,
+          "y": 42.97628861685709
+        }
+      },
+      "addressSource": "https://www.benedictsbreakfast.ca/",
+      "addressExcerpts": [
+        "623 King Street"
+      ]
+    },
+    {
+      "venueId": "fireside-restaurant-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 93116,
+          "nei_id": 7766,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Fireside Restaurant",
+          "businessstreetnumber": "153",
+          "businessstreetname": "Southworth Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B1Z3",
+          "businesswebsite": "www.firesidewelland.com",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.23565540116347,
+          "y": 42.977213065713315
+        }
+      },
+      "addressSource": "https://firesidewelland.com/",
+      "addressExcerpts": [
+        "153 Southworth Street North"
+      ]
+    },
+    {
+      "venueId": "evelyns-sandwich-factory-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 97353,
+          "nei_id": 8074,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Evelyn's Sandwich Factory",
+          "businessstreetnumber": "15",
+          "businessstreetname": "Niagara Street",
+          "businessunit": null,
+          "businesspostalcode": "L3C1H9",
+          "businesswebsite": "www.evelynssandwichfactory.weebly.com",
+          "primarynaics": 722512,
+          "industry": "Limited-service eating places"
+        },
+        "geometry": {
+          "x": -79.25289475732885,
+          "y": 42.991957167059326
+        }
+      },
+      "addressSource": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/page/2/",
+      "addressExcerpts": [
+        "15 Niagara Street"
+      ]
+    },
+    {
+      "venueId": "east-side-diner-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 88336,
+          "nei_id": 12475,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "East Side Diner",
+          "businessstreetnumber": "268",
+          "businessstreetname": "East Main Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B3W9",
+          "businesswebsite": null,
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.24260961806547,
+          "y": 42.99351970653087
+        }
+      },
+      "addressSource": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/",
+      "addressExcerpts": [
+        "268 East Main Street"
+      ]
+    },
+    {
+      "venueId": "cheers-restaurant-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 84924,
+          "nei_id": 7791,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Cheers Restaurant",
+          "businessstreetnumber": "292",
+          "businessstreetname": "East Main Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B3W9",
+          "businesswebsite": "www.cheerswelland.com",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.2416211407228,
+          "y": 42.993635099923054
+        }
+      },
+      "addressSource": "https://cheersyiamas.com/",
+      "addressExcerpts": [
+        "292 East Main Street"
+      ]
+    },
+    {
+      "venueId": "european-pantry-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 85033,
+          "nei_id": 7167,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "The European Pantry",
+          "businessstreetnumber": "30",
+          "businessstreetname": "Avenue Place",
+          "businessunit": null,
+          "businesspostalcode": "L3B3W2",
+          "businesswebsite": "www.theeuropeanpantry.com",
+          "primarynaics": 445110,
+          "industry": "Supermarkets and other grocery retailers (except Convenience retailers)"
+        },
+        "geometry": {
+          "x": -79.24950724828177,
+          "y": 42.99031193638368
+        }
+      },
+      "addressSource": "https://theeuropeanpantry.com/",
+      "addressExcerpts": [
+        "30 Avenue Place"
+      ]
+    },
+    {
+      "venueId": "cafe-amalia-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 97748,
+          "nei_id": 7352,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Cafe Amalia",
+          "businessstreetnumber": "445",
+          "businessstreetname": "Thorold Road",
+          "businessunit": null,
+          "businesspostalcode": "L3C3W7",
+          "businesswebsite": null,
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.27783508543072,
+          "y": 43.003424827129386
+        }
+      },
+      "addressSource": "https://www.thoroldtoday.ca/directory/restaurants-all/cafe-amalia-11738",
+      "addressExcerpts": [
+        "445 Thorold Road"
+      ]
+    },
+    {
+      "venueId": "thailandia-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 90189,
+          "nei_id": 8005,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Thailandia",
+          "businessstreetnumber": "119",
+          "businessstreetname": "East Main Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B3W5",
+          "businesswebsite": null,
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.24735965906753,
+          "y": 42.992021219767395
+        }
+      },
+      "addressSource": "https://www.thailandiacuisine.ca/",
+      "addressExcerpts": [
+        "119 East Main Street"
+      ]
+    },
+    {
+      "venueId": "cool-licks-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 97956,
+          "nei_id": 7677,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Cool Licks Ice Cream Parlour ",
+          "businessstreetnumber": "642",
+          "businessstreetname": "King Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B3L1",
+          "businesswebsite": null,
+          "primarynaics": 722512,
+          "industry": "Limited-service eating places"
+        },
+        "geometry": {
+          "x": -79.2507774581022,
+          "y": 42.975369614095435
+        }
+      },
+      "addressSource": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=B7F38656-9068-4200-A305-6F97C50D70DA",
+      "addressExcerpts": [
+        "642 King Street"
+      ]
+    },
+    {
+      "venueId": "breakwall-brewing-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 95005,
+          "nei_id": 30784,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Breakwall Brewing Company",
+          "businessstreetnumber": "46",
+          "businessstreetname": "Clarence Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K3E9",
+          "businesswebsite": "www.breakwallbrewery.ca",
+          "primarynaics": 312120,
+          "industry": "Breweries"
+        },
+        "geometry": {
+          "x": -79.25182364561506,
+          "y": 42.885981956653964
+        }
+      },
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressExcerpts": [
+        "46 Clarence Street"
+      ]
+    },
+    {
+      "venueId": "the-lock-pizza-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 97787,
+          "nei_id": 12568,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "The Lock Wood Fired Pizza",
+          "businessstreetnumber": "182",
+          "businessstreetname": "West Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K3E7",
+          "businesswebsite": null,
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25032115659464,
+          "y": 42.88454855351787
+        }
+      },
+      "addressSource": "https://thelockpizza.com/",
+      "addressExcerpts": [
+        "182 West Street"
+      ]
+    },
+    {
+      "venueId": "canalside-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 95605,
+          "nei_id": 9039,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Canalside Restaurant Inn and Kitchen Store",
+          "businessstreetnumber": "232",
+          "businessstreetname": "West Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K4H3",
+          "businesswebsite": "www.canalside.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.2504036043905,
+          "y": 42.885882539308724
+        }
+      },
+      "addressSource": "https://www.canalside.ca/",
+      "addressExcerpts": [
+        "232 West Street"
+      ]
+    },
+    {
+      "venueId": "san-marcos-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 87773,
+          "nei_id": 9087,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "San Marco's Ristorante",
+          "businessstreetnumber": "164",
+          "businessstreetname": "Clarence Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K3G5",
+          "businesswebsite": "www.sanmarcosristorante.com",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25606651250192,
+          "y": 42.885770911844496
+        }
+      },
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressExcerpts": [
+        "164 Clarence Street"
+      ]
+    },
+    {
+      "venueId": "archies-subs-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 96048,
+          "nei_id": 8970,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Archie's Subs",
+          "businessstreetnumber": "95",
+          "businessstreetname": "Clarence Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K3G2",
+          "businesswebsite": null,
+          "primarynaics": 722512,
+          "industry": "Limited-service eating places"
+        },
+        "geometry": {
+          "x": -79.25354497621898,
+          "y": 42.88646633832432
+        }
+      },
+      "addressSource": "https://archiessubs.com/",
+      "addressExcerpts": [
+        "95 Clarence Street"
+      ]
+    },
+    {
+      "venueId": "eh-amigos-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 96028,
+          "nei_id": 8938,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Eh Amigos Cantina",
+          "businessstreetnumber": "20",
+          "businessstreetname": "Clarence Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K3E8",
+          "businesswebsite": null,
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25076306008846,
+          "y": 42.885973583524965
+        }
+      },
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressExcerpts": [
+        "20 Clarence Street"
+      ]
+    },
+    {
+      "venueId": "minor-fisheries-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 96045,
+          "nei_id": 9112,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Minor Fisheries Ltd.",
+          "businessstreetnumber": "176",
+          "businessstreetname": "West Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K4E2",
+          "businesswebsite": "www.minorfisheries.net",
+          "primarynaics": 722512,
+          "industry": "Limited-service eating places"
+        },
+        "geometry": {
+          "x": -79.25030864720014,
+          "y": 42.884422293603706
+        }
+      },
+      "addressSource": "https://www.minorfisheries.net",
+      "addressExcerpts": [
+        "176 West Street"
+      ]
+    },
+    {
+      "venueId": "lucky-thai-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 96089,
+          "nei_id": 30724,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Lucky Thai Restaurant",
+          "businessstreetnumber": "196",
+          "businessstreetname": "Main Street West",
+          "businessunit": null,
+          "businesspostalcode": "L3K3V4",
+          "businesswebsite": "www.luckythai.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25177295617894,
+          "y": 42.89969894173061
+        }
+      },
+      "addressSource": "https://luckythai.ca/",
+      "addressExcerpts": [
+        "196 Main Street West"
+      ]
+    },
+    {
+      "venueId": "la-dolce-vita-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 85873,
+          "nei_id": 9307,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "La Dolce Vita Bakery",
+          "businessstreetnumber": "331",
+          "businessstreetname": "Main Street West",
+          "businessunit": null,
+          "businesspostalcode": "L3K3V8",
+          "businesswebsite": "www.LDVbakery.ca",
+          "primarynaics": 311811,
+          "industry": "Bakeries, manufacture of products for retail sale"
+        },
+        "geometry": {
+          "x": -79.25563297274624,
+          "y": 42.89914555886797
+        }
+      },
+      "addressSource": "https://ldvbakery.ca/",
+      "addressExcerpts": [
+        "331 Main Street West"
+      ]
+    },
+    {
+      "venueId": "backroad-barbecue-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 95544,
+          "nei_id": 51269,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Backroad Barbecue Company",
+          "businessstreetnumber": "344",
+          "businessstreetname": "King Street",
+          "businessunit": null,
+          "businesspostalcode": "L3K4H3",
+          "businesswebsite": "www.backroadbbq.ca",
+          "primarynaics": 722320,
+          "industry": "Caterers"
+        },
+        "geometry": {
+          "x": -79.25208106808807,
+          "y": 42.88912369018267
+        }
+      },
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "addressExcerpts": [
+        "344 King Street"
+      ]
+    },
+    {
+      "venueId": "whiskey-and-walleye-port-colborne",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 84853,
+          "nei_id": 50819,
+          "Year": 2025,
+          "municipality": "Port Colborne",
+          "businessname": "Whiskey & Walleye",
+          "businessstreetnumber": "3",
+          "businessstreetname": "Marina Drive",
+          "businessunit": null,
+          "businesspostalcode": "L3K6C6",
+          "businesswebsite": "www.whiskeyandwalleye.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.25422868300654,
+          "y": 42.87703334640099
+        }
+      },
+      "addressSource": "https://www.whiskeyandwalleye.ca",
+      "addressExcerpts": [
+        "3 Marina Drive"
+      ]
+    },
+    {
+      "venueId": "rizzos-house-of-parm-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 90686,
+          "nei_id": 51262,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Rizzo's House of Parm",
+          "businessstreetnumber": "2",
+          "businessstreetname": "Ridgeway Road",
+          "businessunit": null,
+          "businesspostalcode": "L0S1N0",
+          "businesswebsite": "www.rizzoshouseofparm.com",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.0585929798803,
+          "y": 42.87626969253388
+        }
+      },
+      "addressSource": "https://www.rizzoshouseofparm.com/contact",
+      "addressExcerpts": [
+        "2 Ridgeway Road"
+      ]
+    },
+    {
+      "venueId": "brimstone-brewing-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 86219,
+          "nei_id": 8769,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Brimstone Brewing Company",
+          "businessstreetnumber": "209",
+          "businessstreetname": "Ridge Road North",
+          "businessunit": null,
+          "businesspostalcode": "L0S1N0",
+          "businesswebsite": "www.brimstonebrewing.ca",
+          "primarynaics": 312120,
+          "industry": "Breweries"
+        },
+        "geometry": {
+          "x": -79.05225105801554,
+          "y": 42.88049329651216
+        }
+      },
+      "addressSource": "https://www.brimstonebrewing.ca",
+      "addressExcerpts": [
+        "209 Ridge Road North"
+      ]
+    },
+    {
+      "venueId": "335-on-the-ridge-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 97522,
+          "nei_id": 8765,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "335 on the Ridge",
+          "businessstreetnumber": "335",
+          "businessstreetname": "Ridge Road North",
+          "businessunit": null,
+          "businesspostalcode": "L0S1N0",
+          "businesswebsite": "www.thekitchen.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.05235805316211,
+          "y": 42.88397550199417
+        }
+      },
+      "addressSource": "https://335ontheridge.ca/",
+      "addressExcerpts": [
+        "335 Ridge Road North"
+      ]
+    },
+    {
+      "venueId": "trailside-bar-and-grill-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 85852,
+          "nei_id": 8817,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Trailside Bar & Grill",
+          "businessstreetnumber": "282",
+          "businessstreetname": "Ridge Road North",
+          "businessunit": null,
+          "businesspostalcode": "L0S1N0",
+          "businesswebsite": "www.trailsidebarandgrill.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.05135858882821,
+          "y": 42.88254023170263
+        }
+      },
+      "addressSource": "https://trailsidebarandgrill.ca/",
+      "addressExcerpts": [
+        "282 Ridge Road North"
+      ]
+    },
+    {
+      "venueId": "erie-indian-bistro-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 92504,
+          "nei_id": 60608,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Erie Indian Bistro",
+          "businessstreetnumber": "367",
+          "businessstreetname": "Ridge Road North",
+          "businessunit": null,
+          "businesspostalcode": "L0S1N0",
+          "businesswebsite": "www.erieindianbistro.com",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -79.05241156913947,
+          "y": 42.88476678970492
+        }
+      },
+      "addressSource": "https://erieindianbistro.com/",
+      "addressExcerpts": [
+        "367 Ridge Road North"
+      ]
+    },
+    {
+      "venueId": "happy-jacks-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 91457,
+          "nei_id": 8703,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Happy Jack's Restaurant and Tavern",
+          "businessstreetnumber": "98",
+          "businessstreetname": "Niagara Boulevard",
+          "businessunit": null,
+          "businesspostalcode": "L2A3G5",
+          "businesswebsite": "www.happyjacksrestaurant.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -78.90902961428628,
+          "y": 42.91136085189886
+        }
+      },
+      "addressSource": "https://happyjacksrestaurant.ca/",
+      "addressExcerpts": [
+        "98 Niagara Boulevard"
+      ]
+    },
+    {
+      "venueId": "the-barrel-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 89290,
+          "nei_id": 8409,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Barrel Pizza Parlour and Spaghetti",
+          "businessstreetnumber": "224",
+          "businessstreetname": "Garrison Road",
+          "businessunit": null,
+          "businesspostalcode": "L2A1M7",
+          "businesswebsite": "www.thebarrel.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -78.92294687629877,
+          "y": 42.905179789876364
+        }
+      },
+      "addressSource": "https://thebarrel.ca/",
+      "addressExcerpts": [
+        "224 Garrison Road"
+      ]
+    },
+    {
+      "venueId": "green-acres-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 85316,
+          "nei_id": 8504,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Green Acres Family Restaurant",
+          "businessstreetnumber": "1554",
+          "businessstreetname": "Garrison Road",
+          "businessunit": null,
+          "businesspostalcode": "L2A5P1",
+          "businesswebsite": "www.greenacresrestaurant.ca",
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -78.97321319434351,
+          "y": 42.9050549911142
+        }
+      },
+      "addressSource": "https://greenacresrestaurant.ca/",
+      "addressExcerpts": [
+        "1554 Garrison Road"
+      ]
+    },
+    {
+      "venueId": "niagara-samosa-factory-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 87495,
+          "nei_id": 12542,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Niagara Samosa Factory",
+          "businessstreetnumber": "562",
+          "businessstreetname": "Central Avenue",
+          "businessunit": null,
+          "businesspostalcode": "L2A3V3",
+          "businesswebsite": "www.thebestsamosa.com",
+          "primarynaics": 722512,
+          "industry": "Limited-service eating places"
+        },
+        "geometry": {
+          "x": -78.91864563299588,
+          "y": 42.930144191078746
+        }
+      },
+      "addressSource": "https://bridgeburgdistrict.ca/index.php/business-listings/food-drink",
+      "addressExcerpts": [
+        "562 Central Avenue"
+      ]
+    },
+    {
+      "venueId": "little-red-coffee-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 87887,
+          "nei_id": 30965,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "Little Red Coffee",
+          "businessstreetnumber": "46",
+          "businessstreetname": "Queen Street",
+          "businessunit": null,
+          "businesspostalcode": "L2A1T8",
+          "businesswebsite": "www.littleredcoffee.ca",
+          "primarynaics": 722512,
+          "industry": "Limited-service eating places"
+        },
+        "geometry": {
+          "x": -78.91219162068013,
+          "y": 42.90922099318894
+        }
+      },
+      "addressSource": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "addressExcerpts": [
+        "46 Queen Street"
+      ]
+    },
+    {
+      "venueId": "you-deserve-it-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 95238,
+          "nei_id": 8518,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "You Deserve It Cafe and Creamery",
+          "businessstreetnumber": "1243",
+          "businessstreetname": "Garrison Road",
+          "businessunit": "5",
+          "businesspostalcode": "L2A1P2",
+          "businesswebsite": null,
+          "primarynaics": 722512,
+          "industry": "Limited-service eating places"
+        },
+        "geometry": {
+          "x": -78.96164039955106,
+          "y": 42.904438040676794
+        }
+      },
+      "addressSource": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "addressExcerpts": [
+        "1243 Garrison Road, Unit 5"
+      ]
+    },
+    {
+      "venueId": "city-thai-fort-erie",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Business identity and address matched to the independent address source. Legacy branding retained in the survey record where applicable. Source publication year is not proof of current operating hours.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 94036,
+          "nei_id": 30958,
+          "Year": 2025,
+          "municipality": "Fort Erie",
+          "businessname": "City Thai Restaurant ",
+          "businessstreetnumber": "93",
+          "businessstreetname": "Niagara Boulevard",
+          "businessunit": null,
+          "businesspostalcode": "L2S3G4",
+          "businesswebsite": null,
+          "primarynaics": 722511,
+          "industry": "Full-service restaurants"
+        },
+        "geometry": {
+          "x": -78.90981919991535,
+          "y": 42.91091115260482
+        }
+      },
+      "addressSource": "https://www.citythai.org/",
+      "addressExcerpts": [
+        "93 Niagara Boulevard"
+      ]
+    },
+    {
+      "venueId": "rex-hotel-welland",
+      "decision": "accepted",
+      "reviewedAt": "2026-11-28",
+      "reason": "Same Rex Hotel business at 346 King Street; restaurant confirmed by official address record, distinct from unrelated Rexall stores.",
+      "inventoryRecord": {
+        "attributes": {
+          "OBJECTID": 92604,
+          "nei_id": 7642,
+          "Year": 2025,
+          "municipality": "Welland",
+          "businessname": "Rex Hotel Ltd.",
+          "businessstreetnumber": "346",
+          "businessstreetname": "King Street",
+          "businessunit": null,
+          "businesspostalcode": "L3B3K3",
+          "businesswebsite": "www.rexpizza.ca",
+          "primarynaics": 721111,
+          "industry": "Hotels"
+        },
+        "geometry": {
+          "x": -79.25075257590996,
+          "y": 42.984505199742685
+        }
+      },
+      "addressSource": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=2B959480-09D6-4C2A-81AF-D9AA1CDFEB06",
+      "addressExcerpts": [
+        "346 King Street"
+      ]
     }
   ],
   "pendingLeads": [

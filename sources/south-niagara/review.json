@@ -1,0 +1,411 @@
+{
+  "reviewedAt": "2026-11-28",
+  "scope": [
+    "Welland",
+    "Port Colborne",
+    "Fort Erie",
+    "Ridgeway (Fort Erie locality)",
+    "Crystal Beach (Fort Erie locality)"
+  ],
+  "before": {
+    "Welland": 5,
+    "Port Colborne": 1,
+    "Fort Erie": 2
+  },
+  "addedVenueIds": [
+    "black-sheep-coffee-roasters-welland",
+    "bridgewater-brewery-welland",
+    "blue-star-restaurant-welland",
+    "benedicts-breakfast-welland",
+    "fireside-restaurant-welland",
+    "evelyns-sandwich-factory-welland",
+    "east-side-diner-welland",
+    "cheers-restaurant-welland",
+    "european-pantry-welland",
+    "cafe-amalia-welland",
+    "thailandia-welland",
+    "bomb-bish-bakery-welland",
+    "cool-licks-welland",
+    "breakwall-brewing-port-colborne",
+    "the-lock-pizza-port-colborne",
+    "canalside-port-colborne",
+    "san-marcos-port-colborne",
+    "pie-guys-port-colborne",
+    "archies-subs-port-colborne",
+    "eh-amigos-port-colborne",
+    "minor-fisheries-port-colborne",
+    "lucky-thai-port-colborne",
+    "la-dolce-vita-port-colborne",
+    "backroad-barbecue-port-colborne",
+    "whiskey-and-walleye-port-colborne",
+    "rizzos-house-of-parm-fort-erie",
+    "brimstone-brewing-fort-erie",
+    "335-on-the-ridge-fort-erie",
+    "trailside-bar-and-grill-fort-erie",
+    "erie-indian-bistro-fort-erie",
+    "aneta-pizzeria-fort-erie",
+    "happy-jacks-fort-erie",
+    "the-barrel-fort-erie",
+    "green-acres-fort-erie",
+    "niagara-samosa-factory-fort-erie",
+    "little-red-coffee-fort-erie",
+    "you-deserve-it-fort-erie",
+    "city-thai-fort-erie",
+    "kaizen-sushi-and-ramen-fort-erie",
+    "kinfolk-bakeshop-fort-erie",
+    "red-ganache-ridgeway-fort-erie",
+    "rex-hotel-welland"
+  ],
+  "addressReviews": [
+    {
+      "venueId": "black-sheep-coffee-roasters-welland",
+      "address": "64 Niagara Street",
+      "addressSource": "https://blacksheepniagara.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "bridgewater-brewery-welland",
+      "address": "60 Niagara Street",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "blue-star-restaurant-welland",
+      "address": "676 King Street",
+      "addressSource": "https://www.wellandbluestar.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "benedicts-breakfast-welland",
+      "address": "623 King Street",
+      "addressSource": "https://www.benedictsbreakfast.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "fireside-restaurant-welland",
+      "address": "153 Southworth Street North",
+      "addressSource": "https://firesidewelland.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "evelyns-sandwich-factory-welland",
+      "address": "15 Niagara Street",
+      "addressSource": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/page/2/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "east-side-diner-welland",
+      "address": "268 East Main Street",
+      "addressSource": "https://downtownwelland.ca/business-directory/wpbdp_category/food-beverage/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "cheers-restaurant-welland",
+      "address": "292 East Main Street",
+      "addressSource": "https://cheersyiamas.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "european-pantry-welland",
+      "address": "30 Avenue Place",
+      "addressSource": "https://theeuropeanpantry.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "cafe-amalia-welland",
+      "address": "445 Thorold Road",
+      "addressSource": "https://www.thoroldtoday.ca/directory/restaurants-all/cafe-amalia-11738",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "thailandia-welland",
+      "address": "119 East Main Street",
+      "addressSource": "https://www.thailandiacuisine.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "bomb-bish-bakery-welland",
+      "address": "185 East Main Street",
+      "addressSource": "https://bombbishbakery.ca/",
+      "mapped": false,
+      "reason": "Current address checked; no accepted same-business inventory point"
+    },
+    {
+      "venueId": "cool-licks-welland",
+      "address": "642 King Street",
+      "addressSource": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=B7F38656-9068-4200-A305-6F97C50D70DA",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "breakwall-brewing-port-colborne",
+      "address": "46 Clarence Street",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "the-lock-pizza-port-colborne",
+      "address": "182 West Street",
+      "addressSource": "https://thelockpizza.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "canalside-port-colborne",
+      "address": "232 West Street",
+      "addressSource": "https://www.canalside.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "san-marcos-port-colborne",
+      "address": "164 Clarence Street",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "pie-guys-port-colborne",
+      "address": "118 West Street",
+      "addressSource": "https://thepieguysbakery.com/",
+      "mapped": false,
+      "reason": "Current address checked; no accepted same-business inventory point"
+    },
+    {
+      "venueId": "archies-subs-port-colborne",
+      "address": "95 Clarence Street",
+      "addressSource": "https://archiessubs.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "eh-amigos-port-colborne",
+      "address": "20 Clarence Street",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "minor-fisheries-port-colborne",
+      "address": "176 West Street",
+      "addressSource": "https://www.minorfisheries.net",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "lucky-thai-port-colborne",
+      "address": "196 Main Street West",
+      "addressSource": "https://luckythai.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "la-dolce-vita-port-colborne",
+      "address": "331 Main Street West",
+      "addressSource": "https://ldvbakery.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "backroad-barbecue-port-colborne",
+      "address": "344 King Street",
+      "addressSource": "https://lighthousetheatre.com/directory/port-colborne/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "whiskey-and-walleye-port-colborne",
+      "address": "3 Marina Drive",
+      "addressSource": "https://www.whiskeyandwalleye.ca",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "rizzos-house-of-parm-fort-erie",
+      "address": "2 Ridgeway Road",
+      "addressSource": "https://www.rizzoshouseofparm.com/contact",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "brimstone-brewing-fort-erie",
+      "address": "209 Ridge Road North",
+      "addressSource": "https://www.brimstonebrewing.ca",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "335-on-the-ridge-fort-erie",
+      "address": "335 Ridge Road North",
+      "addressSource": "https://335ontheridge.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "trailside-bar-and-grill-fort-erie",
+      "address": "282 Ridge Road North",
+      "addressSource": "https://trailsidebarandgrill.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "erie-indian-bistro-fort-erie",
+      "address": "367 Ridge Road North",
+      "addressSource": "https://erieindianbistro.com/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "aneta-pizzeria-fort-erie",
+      "address": "504 Ridge Road North",
+      "addressSource": "https://www.yellowpages.ca/bus/Ontario/Ridgeway/Aneta-Pizzeria/89040.html",
+      "mapped": false,
+      "reason": "Current address checked; no accepted same-business inventory point"
+    },
+    {
+      "venueId": "happy-jacks-fort-erie",
+      "address": "98 Niagara Boulevard",
+      "addressSource": "https://happyjacksrestaurant.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "the-barrel-fort-erie",
+      "address": "224 Garrison Road",
+      "addressSource": "https://thebarrel.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "green-acres-fort-erie",
+      "address": "1554 Garrison Road",
+      "addressSource": "https://greenacresrestaurant.ca/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "niagara-samosa-factory-fort-erie",
+      "address": "562 Central Avenue",
+      "addressSource": "https://bridgeburgdistrict.ca/index.php/business-listings/food-drink",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "little-red-coffee-fort-erie",
+      "address": "46 Queen Street",
+      "addressSource": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "you-deserve-it-fort-erie",
+      "address": "1243 Garrison Road, Unit 5",
+      "addressSource": "https://www.forterie.ca/media/m2jppshb/2025-2026-fort-erie-visitor-guide-final-single-pages-reduced.pdf",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "city-thai-fort-erie",
+      "address": "93 Niagara Boulevard",
+      "addressSource": "https://www.citythai.org/",
+      "mapped": true,
+      "reason": "Reviewed match to same business/address in 2025 inventory"
+    },
+    {
+      "venueId": "kaizen-sushi-and-ramen-fort-erie",
+      "address": "41 Jarvis Street",
+      "addressSource": "https://www.kaizensushiandramen.com/",
+      "mapped": false,
+      "reason": "Current address checked; no accepted same-business inventory point"
+    },
+    {
+      "venueId": "kinfolk-bakeshop-fort-erie",
+      "address": "250 Ridge Road North",
+      "addressSource": "https://www.kinfolkridgeway.ca/",
+      "mapped": false,
+      "reason": "New business at verified address; predecessor point not reused"
+    },
+    {
+      "venueId": "red-ganache-ridgeway-fort-erie",
+      "address": "238 Ridge Road North",
+      "addressSource": "https://www.crystalridgego.com/listings/red-ganache",
+      "mapped": false,
+      "reason": "New business at verified address; predecessor point not reused"
+    },
+    {
+      "venueId": "rex-hotel-welland",
+      "address": "346 King Street",
+      "addressSource": "https://www.niagararegion.ca/health/inspect/inspection.aspx?id=2B959480-09D6-4C2A-81AF-D9AA1CDFEB06",
+      "mapped": true,
+      "reason": "Same hotel/restaurant identity and address matched"
+    }
+  ],
+  "method": "Business sites, BIA/visitor directories and official address records checked against surveyed business identity and address; no bulk import or predecessor-point transfer. Directory/community/business records are excluded from editorial outlet counts. Air Canada enRoute supplies a distinct historical editorial record for Rizzo’s.",
+  "excludedOrHeld": [
+    {
+      "name": "Don Marco’s Italian Eatery",
+      "reason": "Inventory website resolves to unrelated gambling content. No business-site link imported; current location needs independent confirmation."
+    },
+    {
+      "name": "Bremfield’s",
+      "reason": "Reported permanently closed; not added as a new place to visit.",
+      "source": "https://www.restaurantji.com/on/port-colborne/bremfields-/"
+    },
+    {
+      "name": "Cravings by Jayne",
+      "reason": "Reported closed; former domain is expired.",
+      "source": "https://www.restaurantji.com/on/crystal-beach/cravings-by-jayne-/"
+    },
+    {
+      "name": "Sweet E’s Bakeshop",
+      "reason": "Succeeded by Kinfolk at 250 Ridge Road North.",
+      "source": "https://www.crystalridgego.com/categories/restaurants-and-cafes"
+    },
+    {
+      "name": "The King’s Head English Pies",
+      "reason": "Storefront closure reported; current mobile operation/location not verified.",
+      "source": "https://www.crystalridgego.com/categories/restaurants-and-cafes"
+    },
+    {
+      "name": "Pie Guys — Ridgeway",
+      "reason": "Former 238 Ridge Road North branch replaced by Red Ganache; no duplicate or old point imported.",
+      "source": "https://forterieradio.ca/new-bake-shop-and-cafe-coming-to-ridge-road-this-december/"
+    },
+    {
+      "name": "Bomb Bish map point",
+      "reason": "Current 185 East Main Street differs from survey 208 King Street; address included, old point held."
+    },
+    {
+      "name": "Pie Guys — Port Colborne map point",
+      "reason": "Current 118 West Street differs from survey/older directory 148 West Street; old point held."
+    },
+    {
+      "name": "Kaizen Sushi & Ramen map point",
+      "reason": "Official business site confirms 41 Jarvis Street, differing from 111 Jarvis in BIA listing; no matching same-business survey point."
+    },
+    {
+      "name": "Kinfolk / Red Ganache — Ridgeway map points",
+      "reason": "New identities not present in 2025 survey; predecessor points not transferred."
+    },
+    {
+      "name": "Aneta Pizzeria map point",
+      "reason": "Directory address corroborated; business website inaccessible, point held for further verification."
+    },
+    {
+      "name": "Everest Tandoori / Everest Rasoi",
+      "reason": "Names, branches and 871 Niagara Street references conflict; held rather than merging with M.T. Bellies."
+    }
+  ]
+}
